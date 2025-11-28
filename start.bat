@@ -1,0 +1,1 @@
+python main.py --video video/video.mp4 --inter 30 --width 800 --height 800 
